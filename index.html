@@ -200,7 +200,7 @@ footer a{text-decoration:none;display:block;padding:4px 0;color:#d6e2dd}
 footer a:hover{color:#f2d39f}
 footer h4{margin:0 0 10px;color:#f2d39f;font-weight:700;font-size:15px}
 .fine{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-top:20px;font-size:13.5px;color:#93aca4}
-.wa{position:fixed;right:18px;bottom:18px;z-index:25;width:60px;height:60px;border-radius:50%;background:#1d5f51;color:#fff;display:grid;place-items:center;box-shadow:0 14px 28px -10px rgba(0,0,0,.45);transition:transform .25s}
+.wa{position:fixed;left:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:25;width:60px;height:60px;border-radius:50%;background:#1d5f51;color:#fff;display:grid;place-items:center;box-shadow:0 14px 28px -10px rgba(0,0,0,.45);transition:transform .25s}
 .wa:hover{transform:scale(1.07)}
 .wa svg{width:30px;height:30px}
 .wa::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #1d5f51;animation:pulse 2.4s ease-out infinite}
